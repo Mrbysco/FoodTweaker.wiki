@@ -22,8 +22,10 @@ To change the values of an FoodInfo Object you can use the following methods:
     <li>setSaturation(float amount)</li>
     <li>setAlwaysEdible(boolean alwaysEdible)</li>
     <li>setMeat(boolean isMeat)</li>
-    <li>setSanity(float amount) (Available when [Sanity](https://www.curseforge.com/minecraft/mc-mods/sanity) is installed)</li>
+    <li>setSanity(float amount)</li>
 </ul>
+
+```setSanity``` is available when [Sanity](https://www.curseforge.com/minecraft/mc-mods/sanity) is installed
 <br />
 An example would be: <br />
 

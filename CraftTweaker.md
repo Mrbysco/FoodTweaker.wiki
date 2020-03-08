@@ -10,14 +10,29 @@ To construct an FoodInfo Object you can either feed it the IItemStack of an exis
 ```int healAmount, float saturationAmount, boolean isMeat, boolean alwaysEdible```<br /> 
 <br />
 An example would be the following: <br />
-`var beefInfo = FoodInfo(<minecraft:beef>);` <br />
+```var beefInfo = FoodInfo(<minecraft:beef>);``` <br />
 or <br />
-`var beefInfo = FoodInfo(3, 0.3F, true, false);` <br />
+```var beefInfo = FoodInfo(3, 0.3F, true, false);``` <br />
 Which would create a FoodInfo object with the data of raw beef <br />
 
 ## Changing values
-To change the food values of food using the FoodInfo object you can should import the ``Tweaker`` package using: <br />
-``import mods.foodtweaker.Tweaker;`` <br />
+To change the values of an FoodInfo Object you can use the following methods:
+<ul>
+    <li>setHeal(int amount)</li>
+    <li>setSaturation(float amount)</li>
+    <li>setAlwaysEdible(boolean alwaysEdible)</li>
+    <li>setMeat(boolean isMeat)</li>
+    <li>setSanity(float amount) (Available when [Sanity](https://www.curseforge.com/minecraft/mc-mods/sanity) is installed)</li>
+</ul>
 <br />
 An example would be: <br />
-``Tweaker.changeFoodStats(<minecraft:golden_apple:0>, food);`` (Which would give the regular golden apple the food info of raw beef) <br />
+
+```var customInfo = FoodInfo(<minecraft:apple>).setHeal(8).setAlwaysEdible(true);``` <br />
+The above would create a FoodInfo object based on an apple and make it heal more and be always edible)  <br />
+
+## Applying changes
+To change the food values of food using the FoodInfo object you can should import the ``Tweaker`` package using: <br />
+```import mods.foodtweaker.Tweaker;``` <br />
+<br />
+An example would be: <br />
+```Tweaker.changeFoodStats(<minecraft:golden_apple:0>, food);``` (Which would give the regular golden apple the food info of raw beef) <br />

@@ -8,6 +8,7 @@ To properly use the Object you should import the package using the following imp
 ## Constructing FoodInfo
 To construct an FoodInfo Object you can either feed it the IItemStack of an existing food or use the following paremeters <br />
 ```int healAmount, float saturationAmount, boolean isMeat, boolean alwaysEdible```<br /> 
+Note: saturation is a modifier based on healAmount. So having healAmount being 2 and saturationAmount be 2.0f would result in 2x2.0F = 4 saturation bars. <br />
 <br />
 An example would be the following: <br />
 ```var beefInfo = FoodInfo(<minecraft:beef>);``` <br />

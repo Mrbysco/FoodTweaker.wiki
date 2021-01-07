@@ -39,6 +39,7 @@ To change the food values of food using the FoodInfo object you can should impor
 <br />
 An example would be: <br />
 ```Tweaker.changeFoodStats(<minecraft:golden_apple:0>, food);``` (Which would give the regular golden apple the food info of raw beef) <br />
+changeFoodStats can also take in an IItemStack[] to mass change given stacks with the FoodInfo variable given. (starting from version 1.1.3)
 
 ## Example script
-While testing I use the following [script file](https://pastebin.com/UKu61iPF). It might be useful to anyone trying to look for an example :)
+While testing I use the following [script file](https://pastebin.com/WdgekBad). It might be useful to anyone trying to look for an example :)
